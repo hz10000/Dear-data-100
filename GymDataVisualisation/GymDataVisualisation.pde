@@ -175,6 +175,11 @@ void bodyKey() {
   ellipse(970, 400, 20, 20);
   fill(0);
   text("Back", 1000, 408);
+
+  fill(255, 105, 180);
+  ellipse(970, 460, 20, 20);
+  fill(0);
+  text("Legs", 1000, 468);
 }
 
 class GymSet {
